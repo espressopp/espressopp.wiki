@@ -1,0 +1,1 @@
+Contributing page contains rules and guideline how you can contribute to the project. It is the place where you find out that we employ pull requests strategy to provide testing and code reviewing.
