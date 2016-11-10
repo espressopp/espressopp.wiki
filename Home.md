@@ -5,6 +5,11 @@ Welcome to the espressopp wiki!
 * [Roadmap](https://github.com/espressopp/espressopp/wiki/Roadmap)
 * [Contributing](https://github.com/espressopp/espressopp/wiki/Contributing)
 
+# How to's
+* [Coding new method](https://github.com/espressopp/espressopp/wiki/Coding_new_method)
+* [Writing unit test]
+* [Writing documentation]
+
 # Documentation
 * Documentation conventions
 * Roadmap
