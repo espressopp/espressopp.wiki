@@ -8,6 +8,6 @@ To compile html documentation on your machine you have to:
 
 4. `make html`
 
-5. open index.html in your browser for example, `firefox index.html`
+5. open `_build/html/index.html` in your browser for example, `firefox _build/html/index.html`
 
 To get rid of the generated files: `make clean`
