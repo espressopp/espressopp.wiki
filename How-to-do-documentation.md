@@ -20,3 +20,5 @@ to produce a nice ESPResSo.pdf run
 `$ cd _build/latex/`
 
 `$ make all-pdf`
+
+As usual with `make` you can also do `make clean`. I would recommend doing it often, as sometimes the changes you make to python files are now shown after `make` because of the cached data.
