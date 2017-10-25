@@ -11,5 +11,5 @@ Welcome to the espressopp wiki!
 * [Writing documentation]
 
 # Documentation
-* Documentation conventions
+* [How to do documentation](https://github.com/espressopp/espressopp/wiki/How-to-do-documentation)
 * Roadmap
