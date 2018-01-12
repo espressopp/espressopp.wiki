@@ -1,1 +1,0 @@
-[A guide on documentation](asserts/ESPP_documentation_template_v4.pdf )
