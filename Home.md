@@ -8,8 +8,5 @@ Welcome to the espressopp wiki!
 # How to's
 * [Coding new method](https://github.com/espressopp/espressopp/wiki/Coding_new_method)
 * [Writing unit test]
-* [Writing documentation]
-
-# Documentation
-* [How to do documentation](https://github.com/espressopp/espressopp/wiki/How-to-do-documentation)
-* Roadmap
+* [Building documentation](https://github.com/espressopp/espressopp/wiki/How-to-do-documentation)
+* [Detailed documentation guide](https://github.com/espressopp/espressopp/wiki/asserts/ESPP_documentation_template_v4.pdf)
