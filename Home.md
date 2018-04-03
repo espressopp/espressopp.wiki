@@ -1,5 +1,7 @@
-Welcome to the espressopp wiki!
+Welcome to our wiki!
 
+Here you'll find out how to contribute to ESPResSo++. Where to start with GitHub? What do you need to do? How to develop a new method? How to write its documentation for the users? The answers are here!
+ 
 # Development
 * [Coding conventions](https://github.com/espressopp/espressopp/wiki/Coding-conventions)
 * [Roadmap](https://github.com/espressopp/espressopp/wiki/Roadmap)
